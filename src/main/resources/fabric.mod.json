@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "signshopfabric",
+  "version": "${version}",
+  "name": "SignShopFabric",
+  "description": "A mod to warn you when your duribility is low",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/signshopfabric/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "io.github.glxyarcane.signshopfabric.client.SignshopfabricMainClient"
+    ],
+    "main": [
+      "io.github.glxyarcane.signshopfabric.SignshopfabricMain"
+    ]
+  },
+  "mixins": [
+    "signshopfabric.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
